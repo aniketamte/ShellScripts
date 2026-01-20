@@ -1,4 +1,3 @@
-ear
-clear
-clear
-ear'
+#!/bin/bash
+
+echo "Hey EveryOne"
